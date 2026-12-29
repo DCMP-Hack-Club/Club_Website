@@ -85,3 +85,11 @@ html.has-cursor *{cursor:none!important}
 .loader-bar{height: 1px;background: var(--line);position: relative;overflow: hidden;}
 .loader-bar i{position: absolute;inset: 0;background: var(--red);transform-origin: 0 50%;transform: scaleX(0);}
 .loader-place{font-family: var(--font-mono);font-size: 11px;letter-spacing: .18em;text-transform: uppercase;color: var(--muted);}
+
+@keyframes flagBob{0%,100%{transform:translateY(-6px) rotate(-3deg)}50%{transform:translateY(6px) rotate(3deg)}}
+
+.btn{position: relative;display: inline-flex;align-items: center;justify-content: center;gap: 10px;padding: 17px 28px;border-radius: 999px;font-weight: 700;font-size: 15px;letter-spacing: -0.01em;line-height: 1;border: 1px solid transparent; white-space: nowrap;transition: background .3s,color .3s,border-color .3s,box-shadow .4s,transform .35s var(--ease);will-change: transform;}
+.btn .arr{display: inline-block;transition: transform .35s var(--ease);}
+.btn:hover .arr{transform: translateX(5px);}
+.btn-red{background: var(--red);color: #fff;box-shadow: 0 12px 32px -12px rgba(236, 55, 80, .6)}
+.btn-red:hover
